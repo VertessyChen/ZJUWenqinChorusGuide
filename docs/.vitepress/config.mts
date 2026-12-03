@@ -8,7 +8,7 @@ export default defineConfig({
   description: '宣传规范、制作教程与素材资源',
 
   // 部署到 GitHub 项目仓库时使用
-  base: '/wenqin-guide/',
+  base: '/ZJUWenqinChorusGuide/',
 
   themeConfig: {
     nav: [
